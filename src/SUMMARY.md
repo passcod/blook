@@ -2,6 +2,7 @@
 
 - [Introduction](intro.md)
   - [Avatars](avatars/index.md)
+  - [Keys](info/keys.md)
   - [Trademark](info/trademark.md)
 - [Blog]()
   - [2026 | Turn your devboard into an embedded peripheral explorer for Linux](technical/rp-extio.html)
