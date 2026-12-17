@@ -76,7 +76,6 @@
   - [2025](reading/2025/index.md)
 - [Deprecated content](deprecated/index.md)
   - [Blanket license](deprecated/blanket.md)
-  - [Cryptographic keys](info/keys.md)
   - [Outdated]()
     - [No Time for Chrono](technical/no-time-for-chrono.md)
     - [Dhall: not quite it](technical/dhall-review.md)
