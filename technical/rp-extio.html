@@ -37,7 +37,7 @@
             const path_to_root = "../";
             const default_light_theme = "light";
             const default_dark_theme = "navy";
-            window.path_to_searchindex_js = "../searchindex-d74e4877.js";
+            window.path_to_searchindex_js = "../searchindex-b7b105c0.js";
         </script>
         <!-- Start loading toc.js asap -->
         <script src="../toc-d1cb26b5.js"></script>
@@ -182,7 +182,7 @@
                         <h1 id="rp-extio-turn-your-devboard-into-an-embedded-peripheral-explorer-for-linux"><a class="header" href="#rp-extio-turn-your-devboard-into-an-embedded-peripheral-explorer-for-linux">rp-extio: Turn your devboard into an embedded peripheral explorer for Linux</a></h1>
 <h2 id="backstory"><a class="header" href="#backstory">Backstory</a></h2>
 <p>I have a hobby-ish (some of my boards are now in production as part of salaried work, so I’m not entirely sure that still counts as a hobby!) of doing small PCBs and electronics design. As part of that, it’s not infrequent that I have to look at devices that use I2C, SPI, UART, GPIOs etc to connect to and interact with.</p>
-<p>There are different approaches for doing this. One is to make a dev board and then write a firmware that allows you to interact with your stuff. Another is to take a small microcontroller, or a small computer such as a Raspberry Pi, and use that to interact with the components. There are also many dedicated products, such as the Bus Pirate (which is RP2350-based) and FPGA-based tools that allow you to interact more directly, and write little routines to talk to peripherals in a very flexible manner, almost as close as doing it with your microcontroller or your circuitry directly. But those often require specific toolchains, and each of these tools has its own way of doing things. Connecting them to your computer is not always the easiest thing, and I’ve found that iterating quickly is not trivial unless you’re very used to the tool.</p>
+<p>There are different approaches for doing this. One is to make a dev board and then write a firmware that allows you to interact with your stuff. Another is to take a small microcontroller, or a small computer such as a Raspberry Pi, and use that to interact with the components, like an Arduino or suchlike. There are also many dedicated products, such as the Bus Pirate (which is RP2350-based) and FPGA-based tools that allow you to interact more directly, and write little routines to talk to peripherals in a very flexible manner, almost as close as doing it with your microcontroller or your circuitry directly. But those often require specific toolchains, and each of these tools has its own way of doing things. Connecting them to your computer is not always the easiest thing, and I’ve found that iterating quickly is not trivial unless you’re very used to the tool.</p>
 <p>So I really wanted a way to do this more easily, as flexibly, and cheap.</p>
 <p>I wanted to be able to do this with just what’s in my house, and not have to order yet another board, yet another devkit, yet another adapter. I just wanted to grab something that I have on hand, plug it into my computer using USB, plop it into a breadboard, and get going.</p>
 <p>This is where the idea for <strong>rp-extio</strong> came in.</p>
