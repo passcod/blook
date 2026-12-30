@@ -5,7 +5,7 @@
   - [Keys](info/keys.md)
   - [Trademark](info/trademark.md)
 - [Blog]()
-  - [2026 | Turn your devboard into an embedded peripheral explorer for Linux](technical/rp-extio.html)
+  - [2026 | Turn your devboard into an embedded peripheral explorer for Linux](technical/rp-extio.md)
   - [2025 | AI Log](technical/ai-log.md)
   - [2024 | Nouveau on Dell G7 7700](technical/g7-7700-nouveau.md)
   - [2023 | Caddy](technical/caddy.md)

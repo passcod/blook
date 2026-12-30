@@ -4,6 +4,9 @@ language = "en"
 src = "src"
 title = "Félix Saparelli"
 
+[build]
+create-missing = false
+
 [preprocessor.toc]
 renderer = ["html"]
 marker = "* auto-gen TOC;\n{:toc}"
